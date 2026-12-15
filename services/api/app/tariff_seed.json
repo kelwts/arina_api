@@ -1,0 +1,1196 @@
+{
+  "zones": [],
+  "route_prices": [],
+  "catalog": [
+    {
+      "id": "catalog-1",
+      "name": "Нурлат — город",
+      "category": "city",
+      "group": "center",
+      "prices": {
+        "day": 150,
+        "evening": 170,
+        "night": 190
+      },
+      "priority": 0,
+      "color": "#7545e8"
+    },
+    {
+      "id": "catalog-2",
+      "name": "Сахарный",
+      "category": "district",
+      "group": "sugar",
+      "prices": {
+        "day": 200,
+        "evening": 220,
+        "night": 240
+      },
+      "priority": 20,
+      "color": "#ed9b38",
+      "internal_prices": {
+        "day": 180,
+        "evening": 200,
+        "night": 200
+      }
+    },
+    {
+      "id": "catalog-3",
+      "name": "ЖД",
+      "category": "district",
+      "group": "railway",
+      "prices": {
+        "day": 200,
+        "evening": 220,
+        "night": 240
+      },
+      "priority": 20,
+      "color": "#ed9b38",
+      "internal_prices": {
+        "day": 180,
+        "evening": 200,
+        "night": 200
+      }
+    },
+    {
+      "id": "catalog-4",
+      "name": "Афганский",
+      "category": "district",
+      "group": "afghan",
+      "prices": {
+        "day": 200,
+        "evening": 220,
+        "night": 240
+      },
+      "priority": 20,
+      "color": "#ed9b38"
+    },
+    {
+      "id": "catalog-5",
+      "name": "Аэропорт",
+      "category": "district",
+      "group": "airport",
+      "prices": {
+        "day": 200,
+        "evening": 220,
+        "night": 240
+      },
+      "priority": 20,
+      "color": "#ed9b38"
+    },
+    {
+      "id": "catalog-6",
+      "name": "Ключи-Нахаловка",
+      "category": "district",
+      "group": "keys",
+      "prices": {
+        "day": 200,
+        "evening": 220,
+        "night": 240
+      },
+      "priority": 20,
+      "color": "#ed9b38"
+    },
+    {
+      "id": "catalog-7",
+      "name": "Тарн-варн",
+      "category": "district",
+      "group": "tarnvarn",
+      "prices": {
+        "day": 190,
+        "evening": 210,
+        "night": 230
+      },
+      "priority": 20,
+      "color": "#ed9b38"
+    },
+    {
+      "id": "catalog-8",
+      "name": "Кладбище ЖД, улица Кирова",
+      "category": "district",
+      "group": "cemetery",
+      "prices": {
+        "day": 220,
+        "evening": 250,
+        "night": 270
+      },
+      "priority": 40,
+      "color": "#ed9b38"
+    },
+    {
+      "id": "catalog-9",
+      "name": "Промзона Афганский: рынок пиломатериалов — Карат",
+      "category": "overlay",
+      "group": "industrial",
+      "prices": {
+        "day": 20,
+        "evening": 20,
+        "night": 20
+      },
+      "priority": 50,
+      "color": "#ed9b38"
+    },
+    {
+      "id": "catalog-10",
+      "name": "Егоркино, улица Кирова: доплата",
+      "category": "overlay",
+      "group": "egorkino_kirova",
+      "prices": {
+        "day": 100,
+        "evening": 100,
+        "night": 100
+      },
+      "priority": 20,
+      "color": "#ed9b38"
+    },
+    {
+      "id": "catalog-11",
+      "name": "Верхний Нурлат",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 350,
+        "evening": 400,
+        "night": 450
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-12",
+      "name": "Ирбис, заправка",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 350,
+        "evening": 400,
+        "night": 450
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-13",
+      "name": "Карьер",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 300,
+        "evening": 350,
+        "night": 400
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-14",
+      "name": "Кафе «Родник»",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 250,
+        "evening": 300,
+        "night": 350
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-15",
+      "name": "Кондурча, парк",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 270,
+        "evening": 320,
+        "night": 370
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-16",
+      "name": "Нижний Нурлат",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 350,
+        "evening": 400,
+        "night": 450
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-17",
+      "name": "Новое Иглайкино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 350,
+        "evening": 400,
+        "night": 450
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-18",
+      "name": "Пушкино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 300,
+        "evening": 350,
+        "night": 400
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-19",
+      "name": "Трактир — Дабро",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 350,
+        "evening": 400,
+        "night": 450
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-20",
+      "name": "Чишма",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 300,
+        "evening": 350,
+        "night": 400
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-21",
+      "name": "Чувашская Менча",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 300,
+        "evening": 350,
+        "night": 400
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-22",
+      "name": "Абляскино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 650,
+        "evening": 750,
+        "night": 850
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-23",
+      "name": "Абрыскино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 750,
+        "evening": 850,
+        "night": 950
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-24",
+      "name": "Аксумла",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 500,
+        "evening": 600,
+        "night": 700
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-25",
+      "name": "Андреевка (Нурлатский район)",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1150,
+        "evening": 1250,
+        "night": 1350
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-26",
+      "name": "Андреевка (Самарская область)",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1050,
+        "evening": 1150,
+        "night": 1250
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-27",
+      "name": "Ахметкино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 550,
+        "evening": 650,
+        "night": 750
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-28",
+      "name": "Бикулово",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 800,
+        "evening": 900,
+        "night": 1000
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-29",
+      "name": "Биляр-Озеро",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 900,
+        "evening": 1000,
+        "night": 1100
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-30",
+      "name": "Богдашкино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 850,
+        "evening": 950,
+        "night": 1050
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-31",
+      "name": "Бурейка",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 550,
+        "evening": 650,
+        "night": 750
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-32",
+      "name": "Бурметьево",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 600,
+        "evening": 700,
+        "night": 800
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-33",
+      "name": "Вишнёвая Поляна",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 750,
+        "evening": 850,
+        "night": 950
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-34",
+      "name": "Гайтанкино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 900,
+        "evening": 1000,
+        "night": 1100
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-35",
+      "name": "Егоркино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 450,
+        "evening": 550,
+        "night": 650
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-36",
+      "name": "Единение",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 750,
+        "evening": 850,
+        "night": 950
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-37",
+      "name": "Елаур",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1500,
+        "evening": 1600,
+        "night": 1700
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-38",
+      "name": "Ерепкино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 370,
+        "evening": 470,
+        "night": 570
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-39",
+      "name": "Ерыкла",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1100,
+        "evening": 1200,
+        "night": 1300
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-40",
+      "name": "Заречный",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1200,
+        "evening": 1300,
+        "night": 1400
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-41",
+      "name": "Илюткино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 700,
+        "evening": 800,
+        "night": 900
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-42",
+      "name": "Камышла Средняя",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 450,
+        "evening": 550,
+        "night": 650
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-43",
+      "name": "Камышла Малая",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 430,
+        "evening": 530,
+        "night": 630
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-44",
+      "name": "Караульная Гора",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 600,
+        "evening": 700,
+        "night": 800
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-45",
+      "name": "Красный Октябрь",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 500,
+        "evening": 600,
+        "night": 700
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-46",
+      "name": "Кривое Озеро",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 900,
+        "evening": 1000,
+        "night": 1100
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-47",
+      "name": "Крыловка",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 470,
+        "evening": 570,
+        "night": 670
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-48",
+      "name": "Курманаево",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 700,
+        "evening": 800,
+        "night": 900
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-49",
+      "name": "Мамыково Лесное",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1100,
+        "evening": 1200,
+        "night": 1300
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-50",
+      "name": "Мамыково Степное",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 450,
+        "evening": 550,
+        "night": 650
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-51",
+      "name": "Некрасовка",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 450,
+        "evening": 550,
+        "night": 650
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-52",
+      "name": "Новый Нурлат",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 600,
+        "evening": 700,
+        "night": 800
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-53",
+      "name": "Русская Менча",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 600,
+        "evening": 700,
+        "night": 800
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-54",
+      "name": "Русская Васильевка",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1100,
+        "evening": 1200,
+        "night": 1300
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-55",
+      "name": "Салдакаево",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 900,
+        "evening": 1000,
+        "night": 1100
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-56",
+      "name": "Сосновка",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 2000,
+        "evening": 2100,
+        "night": 2200
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-57",
+      "name": "Светлое Озеро",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 500,
+        "evening": 600,
+        "night": 700
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-58",
+      "name": "Селенгуши",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1400,
+        "evening": 1500,
+        "night": 1600
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-59",
+      "name": "Советский Нурлат",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 700,
+        "evening": 800,
+        "night": 900
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-60",
+      "name": "Старый Аул",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1000,
+        "evening": 1100,
+        "night": 1200
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-61",
+      "name": "Старое Иглайкино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 500,
+        "evening": 600,
+        "night": 700
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-62",
+      "name": "Степное Озеро",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 700,
+        "evening": 800,
+        "night": 900
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-63",
+      "name": "Стекольный",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1650,
+        "evening": 1750,
+        "night": 1850
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-64",
+      "name": "Тенеево",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 750,
+        "evening": 850,
+        "night": 950
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-65",
+      "name": "Турнояс",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1600,
+        "evening": 1700,
+        "night": 1800
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-66",
+      "name": "Тюрнясево",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1000,
+        "evening": 1100,
+        "night": 1200
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-67",
+      "name": "Тимерлик",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1900,
+        "evening": 2000,
+        "night": 2100
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-68",
+      "name": "Урняк",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 800,
+        "evening": 900,
+        "night": 1000
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-69",
+      "name": "Фомкино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 900,
+        "evening": 1000,
+        "night": 1100
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-70",
+      "name": "Черемшан",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 2500,
+        "evening": 2600,
+        "night": 2700
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-71",
+      "name": "Челно-Вершины",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1100,
+        "evening": 1200,
+        "night": 1300
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-72",
+      "name": "Нижние Челны",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1100,
+        "evening": 1200,
+        "night": 1300
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-73",
+      "name": "Средние Челны",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1100,
+        "evening": 1200,
+        "night": 1300
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-74",
+      "name": "Старые Челны",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1700,
+        "evening": 1800,
+        "night": 1900
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-75",
+      "name": "Чулпаново",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1100,
+        "evening": 1200,
+        "night": 1300
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-76",
+      "name": "Шламка",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 550,
+        "evening": 650,
+        "night": 750
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-77",
+      "name": "Якушкино",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 650,
+        "evening": 750,
+        "night": 850
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    },
+    {
+      "id": "catalog-78",
+      "name": "Юреево (Самарская область)",
+      "category": "village",
+      "group": "village",
+      "prices": {
+        "day": 1600,
+        "evening": 1700,
+        "night": 1800
+      },
+      "priority": 20,
+      "color": "#24a58b"
+    }
+  ],
+  "special_rules": [
+    {
+      "id": "tarn-district",
+      "name": "Тарн-варн ↔ районы",
+      "origins": [
+        "tarnvarn"
+      ],
+      "destinations": [
+        "sugar",
+        "railway",
+        "afghan",
+        "airport",
+        "keys"
+      ],
+      "prices": {
+        "day": 220,
+        "evening": 240,
+        "night": 260
+      },
+      "symmetric": true,
+      "priority": 30
+    },
+    {
+      "id": "tarn-city",
+      "name": "Тарн-варн ↔ остальные районы города",
+      "origins": [
+        "tarnvarn"
+      ],
+      "destinations": [
+        "city",
+        "district"
+      ],
+      "prices": {
+        "day": 190,
+        "evening": 210,
+        "night": 230
+      },
+      "symmetric": true,
+      "priority": 10
+    },
+    {
+      "id": "cross-district",
+      "name": "Афганский / Аэропорт ↔ Сахарный / Ключи",
+      "origins": [
+        "afghan",
+        "airport"
+      ],
+      "destinations": [
+        "sugar",
+        "keys"
+      ],
+      "prices": {
+        "day": 220,
+        "evening": 240,
+        "night": 260
+      },
+      "symmetric": true,
+      "priority": 20
+    }
+  ],
+  "settings": {
+    "roundtrip_return_percent": 100,
+    "free_wait_minutes": 5,
+    "wait_per_minute": 5,
+    "baggage": 50,
+    "store_stop": 50,
+    "tow_multiplier": 3,
+    "km_prices": {
+      "day": 35,
+      "evening": 40,
+      "night": 40
+    },
+    "outside_prepayment": true
+  },
+  "services": [
+    {
+      "id": "delivery",
+      "name": "Доставка: посылку передали и забрали",
+      "prices": {
+        "day": 220,
+        "evening": 220,
+        "night": 220
+      },
+      "note": "При двух адресах и более — 180 ₽. Уточнить, за адрес или весь заказ, перед включением."
+    },
+    {
+      "id": "delivery-multiple",
+      "name": "Доставка: два адреса и более",
+      "prices": {
+        "day": 180,
+        "evening": 180,
+        "night": 180
+      },
+      "note": "Перед включением услуги нужно уточнить: 180 ₽ за каждый адрес или за весь заказ."
+    },
+    {
+      "id": "pizza-center",
+      "name": "LA MIA PIZZA — центр",
+      "prices": {
+        "day": 150,
+        "evening": 150,
+        "night": 150
+      },
+      "note": ""
+    },
+    {
+      "id": "pizza-district",
+      "name": "LA MIA PIZZA — районы",
+      "prices": {
+        "day": 200,
+        "evening": 200,
+        "night": 200
+      },
+      "note": ""
+    },
+    {
+      "id": "delivery-pickup",
+      "name": "Водитель сам заходит и забирает посылку",
+      "prices": {
+        "day": 250,
+        "evening": 250,
+        "night": 250
+      },
+      "note": ""
+    },
+    {
+      "id": "shopping",
+      "name": "Сходить в магазин за клиента",
+      "prices": {
+        "day": 400,
+        "evening": 450,
+        "night": 450
+      },
+      "note": "Включена поездка по городу, продукты оплачиваются по чеку отдельно."
+    },
+    {
+      "id": "jumpstart-own",
+      "name": "Прикурить — провода клиента",
+      "prices": {
+        "day": 250,
+        "evening": 250,
+        "night": 250
+      },
+      "note": ""
+    },
+    {
+      "id": "jumpstart-driver",
+      "name": "Прикурить — провода водителя",
+      "prices": {
+        "day": 350,
+        "evening": 350,
+        "night": 350
+      },
+      "note": ""
+    },
+    {
+      "id": "pullout",
+      "name": "Выдернуть машину",
+      "prices": {
+        "day": 300,
+        "evening": 300,
+        "night": 300
+      },
+      "note": "Отдельно от буксировки по тарифу ×3."
+    }
+  ]
+}

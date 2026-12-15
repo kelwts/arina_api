@@ -1,0 +1,166 @@
+{
+  "rows": [
+    {
+      "id": "Q900",
+      "name": "Казань",
+      "region": "Республика Татарстан",
+      "latitude": 55.790833333333,
+      "longitude": 49.114444444444,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q900"
+    },
+    {
+      "id": "Q95041",
+      "name": "Набережные Челны",
+      "region": "Республика Татарстан",
+      "latitude": 55.714852,
+      "longitude": 52.3696525,
+      "aliases": "Челны",
+      "source": "https://www.wikidata.org/wiki/Q95041"
+    },
+    {
+      "id": "Q172657",
+      "name": "Нижнекамск",
+      "region": "Республика Татарстан",
+      "latitude": 55.633333333333,
+      "longitude": 51.816666666667,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q172657"
+    },
+    {
+      "id": "Q103483",
+      "name": "Альметьевск",
+      "region": "Республика Татарстан",
+      "latitude": 54.9,
+      "longitude": 52.3,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q103483"
+    },
+    {
+      "id": "Q132806",
+      "name": "Бугульма",
+      "region": "Республика Татарстан",
+      "latitude": 54.533333333333,
+      "longitude": 52.783333333333,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q132806"
+    },
+    {
+      "id": "Q157458",
+      "name": "Лениногорск",
+      "region": "Республика Татарстан",
+      "latitude": 54.598869444444,
+      "longitude": 52.442272222222,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q157458"
+    },
+    {
+      "id": "Q911",
+      "name": "Уфа",
+      "region": "Республика Башкортостан",
+      "latitude": 54.72611111111111,
+      "longitude": 55.9475,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q911"
+    },
+    {
+      "id": "Q42234",
+      "name": "Бузулук",
+      "region": "Оренбургская область",
+      "latitude": 52.766666666667,
+      "longitude": 52.266666666667,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q42234"
+    },
+    {
+      "id": "Q4239659",
+      "name": "Красный Яр",
+      "region": "Самарская область",
+      "latitude": 53.4975,
+      "longitude": 50.388888888889,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q4239659"
+    },
+    {
+      "id": "Q894",
+      "name": "Самара",
+      "region": "Самарская область",
+      "latitude": 53.183333333333,
+      "longitude": 50.116666666667,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q894"
+    },
+    {
+      "id": "Q5627",
+      "name": "Ульяновск",
+      "region": "Ульяновская область",
+      "latitude": 54.316666666667,
+      "longitude": 48.366666666667,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q5627"
+    },
+    {
+      "id": "Q135285",
+      "name": "Димитровград",
+      "region": "Ульяновская область",
+      "latitude": 54.233333333333,
+      "longitude": 49.583333333333,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q135285"
+    },
+    {
+      "id": "Q198102",
+      "name": "Чистополь",
+      "region": "Республика Татарстан",
+      "latitude": 55.366666666667,
+      "longitude": 50.633333333333,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q198102"
+    },
+    {
+      "id": "Q4059962",
+      "name": "Аксубаево",
+      "region": "Республика Татарстан",
+      "latitude": 54.833333333333,
+      "longitude": 50.783333333333,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q4059962"
+    },
+    {
+      "id": "Q3740264",
+      "name": "Черемшан",
+      "region": "Республика Татарстан",
+      "latitude": 54.65,
+      "longitude": 51.505833333333,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q3740264"
+    },
+    {
+      "id": "Q136576",
+      "name": "Заинск",
+      "region": "Республика Татарстан",
+      "latitude": 55.3,
+      "longitude": 52.016666666667,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q136576"
+    },
+    {
+      "id": "Q998406",
+      "name": "Камские Поляны",
+      "region": "Республика Татарстан",
+      "latitude": 55.430555555556,
+      "longitude": 51.413888888889,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q998406"
+    },
+    {
+      "id": "Q1341",
+      "name": "Тольятти",
+      "region": "Самарская область",
+      "latitude": 53.516666666667,
+      "longitude": 49.416666666667,
+      "aliases": "",
+      "source": "https://www.wikidata.org/wiki/Q1341"
+    }
+  ]
+}
